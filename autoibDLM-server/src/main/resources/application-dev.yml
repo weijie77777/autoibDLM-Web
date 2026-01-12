@@ -1,0 +1,17 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: regiee
+    username: root
+    password: qwe147258
+  alioss:
+    endpoint: https://oss-cn-chengdu.aliyuncs.com
+    bucketName: java-ai-wei123
+    region: cn-chengdu
+  redis:
+    host: localhost
+    port: 6379
+    password: 123456 # 这里的password改成auth 如果是双击redis-server.exe文件的话 如果打开的时候指定了配置文件 用password即可
+    database: 10 # 默认使用的是0号数据库
